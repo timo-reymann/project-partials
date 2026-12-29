@@ -7,9 +7,7 @@ ${PROJECT_NAME}
 
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
-<p align="center">
-    Short description goes here
-</p>
+Short description goes here
 
 ## Install
 
