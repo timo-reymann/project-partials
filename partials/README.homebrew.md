@@ -1,10 +1,11 @@
 homebrew-${PROJECT_NAME}
 ===
-[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 <p align="center">
   <img width="300" src="https://brew.sh/assets/img/homebrew-256x256.png">
 </p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 <p align="center">
 HomeBrew formula for <a href="https://github.com/timo-reymann/${PROJECT_NAME}">${PROJECT_NAME}</a>.
