@@ -1,5 +1,6 @@
 project-partials
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/project-partials)](https://github.com/timo-reymann/project-partials/blob/main/LICENSE)
 
 
@@ -75,3 +76,6 @@ project-partials
   export PROJECT_NAME=my-source-project
   curl -sS https://raw.githubusercontent.com/timo-reymann/project-partials/main/partials/README.homebrew.md | envsubst
   ```
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
