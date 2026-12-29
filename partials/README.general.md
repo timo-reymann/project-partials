@@ -1,5 +1,10 @@
 ${PROJECT_NAME}
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/${REPO_SLUG_NAME})](https://github.com/timo-reymann/${REPO_SLUG_NAME}/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/${REPO_SLUG_NAME}.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/${REPO_SLUG_NAME})
@@ -9,8 +14,6 @@ ${PROJECT_NAME}
 [![pre-commit](https://img.shields.io/badge/%E2%9A%93%20%20pre--commit-enabled-success)](https://pre-commit.com/)
 
 <p align="center">
-	<img width="300" src="./.github/images/logo.png">
-    <br />
     Short description goes here
 </p>
 

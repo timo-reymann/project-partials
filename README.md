@@ -1,12 +1,14 @@
 project-partials
 ===
-[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
-[![LICENSE](https://img.shields.io/github/license/timo-reymann/project-partials)](https://github.com/timo-reymann/project-partials/blob/main/LICENSE)
-
 
 <p align="center">
 	<img width="300" src=".github/images/logo.png">
-    <br />
+</p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+[![LICENSE](https://img.shields.io/github/license/timo-reymann/project-partials)](https://github.com/timo-reymann/project-partials/blob/main/LICENSE)
+
+<p align="center">
     Partial files for projects to copy&pasta and adjust
 </p>
 

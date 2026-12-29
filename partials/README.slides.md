@@ -1,10 +1,13 @@
 ${PROJECT_NAME}
 ===
-[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 <p align="center">
 	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/timo-reymann/master/.images/reference/icon-present.png">
-    <br />
+</p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+
+<p align="center">
     Short description goes here
 </p>
 
